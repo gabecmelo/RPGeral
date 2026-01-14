@@ -1,0 +1,99 @@
+{
+  "welcome": "Welcome, {{name}}!",
+  "login": {
+    "title": "Welcome Back, Adventurer",
+    "email": "Email",
+    "password": "Password",
+    "button": "Enter the Realm",
+    "loading": "Entering the realm...",
+    "register_link": "New to the adventure?",
+    "register_cta": "Create your character",
+    "error": {
+      "email_required": "Email is required",
+      "password_required": "Password is required"
+    }
+  },
+  "register": {
+    "title": "Create Your Character",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "button": "Begin Your Journey",
+    "loading": "Forging your destiny...",
+    "login_link": "Already have a character?",
+    "login_cta": "Enter the realm",
+    "success_title": "Character Created!",
+    "success_message": "Check your email to verify your account and begin your adventure.",
+    "success_button": "Go to Login",
+    "error": {
+      "username_required": "Username is required",
+      "username_min": "Username must be at least 3 characters",
+      "email_required": "Email is required",
+      "email_invalid": "Please enter a valid email address",
+      "password_required": "Password is required",
+      "password_min": "Password must be at least 6 characters",
+      "password_mismatch": "Passwords do not match"
+    },
+    "placeholder": {
+      "username": "Choose your hero name",
+      "email": "hero@example.com",
+      "password": "••••••••"
+    }
+  },
+  "home": {
+    "welcome": "Welcome, {{username}}!",
+    "subtitle": "Your journey begins here. Soon you'll be able to create characters, join sessions, and embark on epic adventures with your friends.",
+    "sign_out": "Sign Out",
+    "characters": {
+      "title": "My Characters",
+      "description": "Create and manage your RPG characters across different systems.",
+      "coming_soon": "Coming Soon →",
+      "test_now": "Test Now!"
+    },
+    "sessions": {
+      "title": "Sessions",
+      "description": "Join or create game sessions with your party.",
+      "coming_soon": "Coming Soon →"
+    },
+    "dice": {
+      "title": "Dice Roller",
+      "description": "A unique dice rolling tool just for you!",
+      "coming_soon": "Coming Soon →"
+    }
+  },
+  "common": {
+    "app_name": "RPGERAL",
+    "tagline": "Your adventure awaits",
+    "tagline_register": "Begin your legend",
+    "loading": "Loading your adventure..."
+  },
+  "systems": {
+    "ordem": "Paranormal Order",
+    "dnd5e": "D&D 5E",
+    "tormenta20": "Tormenta20"
+  },
+  "sheetManager": {
+    "title": "My Characters",
+    "subtitle": "Manage your heroes across different RPG systems",
+    "newCharacter": "Create New Character",
+    "newCharacterDesc": "Begin a new adventure",
+    "searchPlaceholder": "Search characters...",
+    "sortBy": "Sort by",
+    "sortAZ": "A-Z",
+    "sortZA": "Z-A",
+    "filterBy": "Filter by System",
+    "allSystems": "All Systems",
+    "noCharacters": "No characters found",
+    "noCharactersDesc": "Create your first character to begin your journey",
+    "level": "Level",
+    "nex": "NEX",
+    "systemSelector": {
+      "title": "Choose Your System",
+      "subtitle": "Select the RPG system for your new character",
+      "comingSoon": "Coming Soon",
+      "select": "Select",
+      "cancel": "Cancel"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "welcome": "Bem-vindo, {{name}}!",
+  "login": {
+    "title": "Bem-vindo de Volta, Aventureiro",
+    "email": "E-mail",
+    "password": "Senha",
+    "button": "Entrar no Reino",
+    "loading": "Entrando no reino...",
+    "register_link": "Novo na aventura?",
+    "register_cta": "Crie seu personagem",
+    "error": {
+      "email_required": "E-mail é obrigatório",
+      "password_required": "Senha é obrigatória"
+    }
+  },
+  "register": {
+    "title": "Crie Seu Personagem",
+    "username": "Nome de Usuário",
+    "email": "E-mail",
+    "password": "Senha",
+    "confirm_password": "Confirmar Senha",
+    "button": "Começar Sua Jornada",
+    "loading": "Forjando seu destino...",
+    "login_link": "Já tem um personagem?",
+    "login_cta": "Entre no reino",
+    "success_title": "Personagem Criado!",
+    "success_message": "Verifique seu e-mail para confirmar sua conta e começar sua aventura.",
+    "success_button": "Ir para Login",
+    "error": {
+      "username_required": "Nome de usuário é obrigatório",
+      "username_min": "Nome de usuário deve ter pelo menos 3 caracteres",
+      "email_required": "E-mail é obrigatório",
+      "email_invalid": "Por favor, insira um endereço de e-mail válido",
+      "password_required": "Senha é obrigatória",
+      "password_min": "Senha deve ter pelo menos 6 caracteres",
+      "password_mismatch": "As senhas não coincidem"
+    },
+    "placeholder": {
+      "username": "Escolha o nome do seu herói",
+      "email": "heroi@exemplo.com",
+      "password": "••••••••"
+    }
+  },
+  "home": {
+    "welcome": "Bem-vindo, {{username}}!",
+    "subtitle": "Sua jornada começa aqui. Em breve você poderá criar personagens, participar de sessões e embarcar em aventuras épicas junto com seus amigos.",
+    "sign_out": "Sair",
+    "characters": {
+      "title": "Meus Personagens",
+      "description": "Crie e gerencie seus personagens de RPG em diferentes sistemas.",
+      "coming_soon": "Em Breve →",
+      "test_now": "Teste Agora!"
+    },
+    "sessions": {
+      "title": "Sessões",
+      "description": "Participe ou crie sessões de jogo com seu grupo.",
+      "coming_soon": "Em Breve →"
+    },
+    "dice": {
+      "title": "Rolador de Dados",
+      "description": "Uma ferramenta para rolagem de dados exclusiva para você!",
+      "coming_soon": "Em Breve →"
+    }
+  },
+  "common": {
+    "app_name": "RPGERAL",
+    "tagline": "Sua aventura aguarda",
+    "tagline_register": "Comece sua lenda",
+    "loading": "Carregando sua aventura..."
+  },
+  "systems": {
+    "ordem": "Ordem Paranormal",
+    "dnd5e": "D&D 5E",
+    "tormenta20": "Tormenta20"
+  },
+  "sheetManager": {
+    "title": "Meus Personagens",
+    "subtitle": "Gerencie seus heróis em diferentes sistemas de RPG",
+    "newCharacter": "Criar Novo Personagem",
+    "newCharacterDesc": "Comece uma nova aventura",
+    "searchPlaceholder": "Buscar personagens...",
+    "sortBy": "Ordenar por",
+    "sortAZ": "A-Z",
+    "sortZA": "Z-A",
+    "filterBy": "Filtrar por Sistema",
+    "allSystems": "Todos os Sistemas",
+    "noCharacters": "Nenhum personagem encontrado",
+    "noCharactersDesc": "Crie seu primeiro personagem para começar sua jornada",
+    "level": "Nível",
+    "nex": "NEX",
+    "systemSelector": {
+      "title": "Escolha Seu Sistema",
+      "subtitle": "Selecione o sistema de RPG para seu novo personagem",
+      "comingSoon": "Em Breve",
+      "select": "Selecionar",
+      "cancel": "Cancelar"
+    }
+  }
+}
